@@ -72,6 +72,37 @@ button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 #bun p{font:italic 1.5rem var(--serif);margin:.5rem 0 2rem}
 .h{position:fixed;bottom:-40px;color:#c43a54;animation:up linear forwards;pointer-events:none;z-index:70}
 @keyframes up{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+@media(max-width:900px){
+main{padding:0 clamp(24px,7vw,56px) 10vh}
+.side{width:clamp(44px,10vw,72px);opacity:.72}
+.hero h1{font-size:clamp(5rem,16vw,8rem)}
+.scene{padding:0 1vw}
+.sheet{margin:10vh auto;padding:clamp(32px,6vw,48px)}
+.sheet p{font-size:clamp(1.12rem,2.7vw,1.25rem)}
+}
+@media(max-width:600px){
+body.lock{height:100dvh}
+main{padding:0 16px 8vh}
+.side{width:clamp(36px,12vw,52px);opacity:.55}
+.hero{min-height:100dvh}
+.scene{padding:0}
+.hero .kick{font-size:1.05rem}
+.hero h1{font-size:clamp(3.55rem,20vw,5.2rem);margin:.16em 0}
+.hero .sub{font-size:1.2rem;line-height:1.25}
+.hero .hint{bottom:12vh;font-size:.95rem}
+.sheet{width:100%;margin:8vh auto;padding:26px 22px 28px;border-radius:5px;outline-offset:-9px}
+.sheet h2{font-size:clamp(2.35rem,11vw,3rem);margin-bottom:1rem}
+.sheet p{font-size:1.12rem;line-height:1.65}
+.sheet p.big{font-size:1.35rem}
+#env{padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+.env-card{width:min(84vw,360px)}
+#env .msg{bottom:max(8vh,calc(24px + env(safe-area-inset-bottom,0px)));font-size:1.15rem;padding:0 20px}
+.end{margin-top:10vh}
+.end .sign{font-size:1.25rem}
+.end .tag{font-size:1.05rem}
+button.say{min-height:48px;padding:.85rem 1.5rem}
+.foot{height:24vh}
+}
 @media(prefers-reduced-motion:reduce){.rv{transition:none;opacity:1;transform:none}.hero .hint,.h{animation:none}.scene{transform:none}}
 </style></head>
 <body class="lock">
